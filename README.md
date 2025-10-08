@@ -1,3 +1,5 @@
+################READ ME################
+
 This repository contains the code to reproduce model fit and simulations from the paper:
 'Seamless monotherapy-combination phase I dose-escalation model-based design' Clinical Trials (2025). 
 for fitting the proposed 3-parameter Bayesian logistic regression model (BLRM), a 2-parameter BLRM and partial-ordering continual reassessment method (POCRM).
